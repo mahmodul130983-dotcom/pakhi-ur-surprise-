@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bubble Shooter Offline</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+
+    <header>
+        <h1>🫧 Bubble Shooter</h1>
+
+        <div class="top-bar">
+            <div class="box">
+                <span>Score</span>
+                <h2 id="score">0</h2>
+            </div>
+
+            <div class="box">
+                <span>Level</span>
+                <h2 id="level">1</h2>
+            </div>
+
+            <div class="box">
+                <span>Shots</span>
+                <h2 id="shots">0</h2>
+            </div>
+        </div>
+    </header>
+
+    <div class="canvas-area">
+
+        <canvas id="gameCanvas" width="480" height="700"></canvas>
+
+        <div id="gameOver" class="popup hidden">
+            <h2>Game Over</h2>
+            <p>Your Score</p>
+            <h1 id="finalScore">0</h1>
+
+            <button id="restartBtn">
+                Play Again
+            </button>
+        </div>
+
+        <div id="winScreen" class="popup hidden">
+            <h2>🎉 You Win!</h2>
+            <p>Final Score</p>
+            <h1 id="winScore">0</h1>
+
+            <button id="nextBtn">
+                Next Level
+            </button>
+        </div>
+
+    </div>
+
+    <footer>
+
+        <button id="pauseBtn">
+            ⏸ Pause
+        </button>
+
+        <button id="soundBtn">
+            🔊 Sound
+        </button>
+
+        <button id="restartGame">
+            🔄 Restart
+        </button>
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
